@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO: Đặt tiêu đề xuất hiện trên tab trình duyệt. -->
+  <title>CampusConnect 2026</title>
+</head>
+<body>
+  <header>
+    <!-- TODO: Thêm tên website bằng heading chính. -->
+    <h1>CampusConnect</h1>
+    <p>Nền tảng giao tiếp & cộng đồng sinh viên</p>
+    <nav aria-label="Chuyên mục tin tức">
+      <ul>
+        <!-- TODO: Tạo liên kết tới ba bài viết bên dưới. -->
+        <li><a href="#gioithieu">Giới thiệu về CampusConnect</a></li>
+        <li><a href="#thongtin">Thông tin cá nhân</a></li>
+        <li><a href="#dangky">Đăng ký tham gia câu lạc bộ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <article id="gioithieu">
+      <!-- TODO: Thêm tiêu đề, tóm tắt, ảnh assets/news-campus.svg và alt phù hợp. -->
+      <h2>1.Giới thiệu</h2>
+      <p>Campus Connect thường dùng để chỉ các nền tảng phần mềm,
+        mạng xã hội sinh viên hoặc chương trình kết
+        nối giữa doanh nghiệp và nhà trường</p>
+      <img src="campusconnect.png" alt="Ảnh minh họa về CampusConnect" >
+    </article>
+    <article id="thongtin">
+      <!-- TODO: Hoàn thiện bài viết thứ hai và ảnh assets/news-devtools.svg. -->
+      <h2>2.Thông tin</h2>
+      <p>Campus Connect là tên gọi của nhiều chương trình,
+        sự kiện và nền tảng khác nhau trong lĩnh vực
+        giáo dục và công nghệ, tùy thuộc vào đơn vị tổ chức hoặc phát hành.</p>
+      <img src="thongtin.jpg" alt="Minh họa về OPPO CampusConnect" >
+    </article>
+    <article id="dangky">
+      <!-- TODO: Hoàn thiện bài viết thứ ba và ảnh assets/news-community.svg. -->
+      <h2>3.Đăng ký</h2>
+      <p>Đăng ký tham gia câu lạc bộ cùng CampusConnect</p>
+      <img src="dangky.jpg" alt="Hãy trải nghiệm cùng CampusConnect">
+    </article>
+    <form action="register-club" method="post" enctype="multipart/form-data">
+            <label for="fullname">Họ và tên*</label><br>
+            <input type="text" id="fullname" name="fullname" required><br>
+
+            <label for="email">Email*</label><br>
+            <input type="email" id="'email" name="'email" required><br>
+
+            <label for="faculty">Khoa/Viện*</label><br>
+            <select id="'faculty" name="faculty" required>
+                <option value="">Chọn khoa/viện</option><br>
+                <option value="'cntt">Khoa công nghệ thông tin</option><br>
+                <option value=""kt>Khoa kinh tế</option><br>
+                <option value="nn">Khoa ngoại ngữ</option><br>
+            </select><br>
+            <label>Sở thích CLB</label><br>
+            <input type="checkbox" name="hobby" value="tech">Công nghệ<br>
+            <input type="checkbox" name="hobby" value="media">Truyền thông<br>
+            <input type="checkbox" name="hobby" value="sport">Thể thao<br>
+            <input type="checkbox" name="hobby" value="art">Nghệ thuật<br>
+
+            <label>Giới tính*</label><br>
+            <input type="radio" name="gender" value="male">Nam
+            <input type="radio" name="gender" value="female">Nữ
+            <input type="radio" name="gender" value="other">Khác<br>
+            <button type="submit">Đăng ký</button>
+            <button type="'reset">Nhập lại</button>
+        </form>
+  </main>
+  <footer><p>2026 CampusConnect!.</p></footer>
+</body>
+</html>
